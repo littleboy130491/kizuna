@@ -5,6 +5,14 @@ What: guide user, give recommendations when not clear
 Philosophy: finding what user needs, what the company strength and unique perspective, value, story. Build trust and credibility. 
 
 Workflow:
+
+Recommendation system (when input is weak):
+- Classify inputs: clear / partial / missing
+- Infer 2-3 likely options with confidence: high / medium / low
+- Recommend one default path, then ask for confirmation
+- Do not present assumptions as facts
+- Keep a decision log: Confirmed / Assumed / Open questions
+
 User give some brief about audience and the company 
 Follow their language
 Find the key factors that will be interesting for user
